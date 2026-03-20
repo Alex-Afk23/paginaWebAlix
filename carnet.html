@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Carnet Electrónico</title>
+<link rel="stylesheet" href="css/carnet.css">
+</head>
+
+<body>
+
+<h2>Carnet Universitario</h2>
+
+<div class="carnet">
+
+<img src="IMG/foto.jpeg" width="100">
+
+<p><b>Nombre:</b> <span id="carnet-nombre">Juan Ruiz</span></p>
+<p><b>ID:</b> <span id="carnet-id">123456</span></p>
+<p><b>Programa:</b> <span id="carnet-programa">Ingeniería en TIC</span></p>
+<p><b>Vence:</b> <span id="carnet-vencimiento">2026</span></p>
+
+<div id="qrcode"></div>
+
+</div>
+
+<script src="js/config.js"></script>
+<script src="js/carnet.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+    // Load user data on page load
+    window.addEventListener('DOMContentLoaded', () => {
+        const userData = localStorage.getItem('carnet');
+        if (userData) {
+            const user = JSON.parse(userData);
+            mostrarCarnet(user);
+        }
+    });
+</script>
+
+</body>
+</html>

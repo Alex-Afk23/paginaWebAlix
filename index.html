@@ -1,33 +1,74 @@
 <!DOCTYPE html>
-<html lang="es">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>Carnet Unilibrista</title>
-    <link rel="stylesheet" href="styles.css">
+<title>Login - Carnet Digital</title>
+<link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
 
-<div class="carnet">
+<div class="contenedor">
+
     <div class="header">
-        <img src="IMG/Escudo_de_la_Universidad_Libre_de_Colombia.svg.png" alt="Logo Unilibre">
-        <h2>Universidad Libre</h2>
-        <small>Carnet Digital</small>
+        <img src="IMG/escudo.png" class="escudo">
+        <h1>Universidad Libre</h1>
+        <p>Sistema de Carnet Digital</p>
     </div>
 
-    <div class="info">
-        <p><strong>Nombre:</strong> <span id="nombre"></span></p>
-        <p><strong>Programa:</strong> <span id="programa"></span></p>
-        <p><strong>Código:</strong> <span id="codigoEstudiante"></span></p>
+    <div class="login">
+
+        <form id="login-form">
+            <label>Correo institucional o identificación</label>
+            <input type="text" id="login-id" placeholder="correo@unilibre.edu.co o No. ID">
+
+            <label>Contraseña</label>
+            <input type="password" id="login-password" placeholder="Ingrese su contraseña">
+
+            <button type="submit">Iniciar Sesión</button>
+        </form>
+
+        <a href="#">¿Olvidaste tu contraseña?</a>
+
+        <hr>
+
+        <h3>Accesos rápidos</h3>
+
+        <div class="accesos">
+
+            <div class="card">
+                <h4>Visitantes</h4>
+                <p>Ver información del sistema</p>
+            </div>
+
+            <div class="card">
+                <h4>Egresados</h4>
+                <p>Renovación / Solicitud</p>
+            </div>
+
+            <div class="card">
+                <a href="carnet.html" style="text-decoration: none; color: inherit;">
+                    <h4>Ver Carnet</h4>
+                    <p>Acceder a tu carnet digital</p>
+                </a>
+            </div>
+
+        </div>
+
+        <br>
+
+        <a href="preregistro.html">¿Sin cuenta? Realiza tu pre-registro</a>
+
+        <br><br>
+
+        <a href="admin/admin.html">Panel de Administración</a>
+
     </div>
 
-    <!-- Espacio reservado para QR -->
-    <div class="foto" id="qr"></div>
-
-    <div class="codigo">
-        Válido 2026
-    </div>
 </div>
 
-<script src="app.js"></script>
+<script src="js/config.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/navigation.js"></script>
+
 </body>
 </html>
