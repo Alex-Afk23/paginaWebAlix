@@ -44,7 +44,7 @@
             </div>
 
             <div style="margin-top: 30px;">
-                <a href="../index.html" style="font-weight: bold;">
+                <a href="#" onclick="adminLogout(); return false;" style="font-weight: bold;">
                     <i class="fas fa-sign-out-alt"></i> Cerrar Sesion
                 </a>
             </div>
@@ -91,6 +91,11 @@
         </div>
     </footer>
 
+<script src="../js/ui.js"></script>
+<script src="../js/admin-auth.js"></script>
+<script>
+    requireAdminAuth();
+</script>
 <script src="../js/quickAccess.js"></script>
 </body>
 </html>
