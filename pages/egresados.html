@@ -3,54 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carnet Electronico - Universidad Libre</title>
-
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/carnet.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <link rel="stylesheet" href="css/ui.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <title>Egresados - Universidad Libre</title>
+    
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/forms.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
+
     <header class="header">
-        <img src="IMG/escudo.png" alt="Escudo Unilibre" class="escudo" style="width: 70px;">
-        <h1 style="color: white; margin: 0;">Universidad Libre</h1>
-        <p style="color: #ff4d4d; margin: 5px 0 0; font-weight: bold;">Seccional Cucuta</p>
+        <img src="../IMG/escudo.png" alt="Escudo Unilibre" class="escudo">
+        <h1>Universidad Libre</h1>
+        <p>Seccional Cucuta</p>
     </header>
 
-    <h2 style="color: white; margin-top: 20px; text-align: center;">Carnet Universitario</h2>
+    <div class="contenedor">
+        <div class="login">
+            <h2 style="color: #c4001a; margin-top: 0;">Egresados</h2>
+            <p style="color: #666; font-size: 14px; margin-bottom: 20px;">Solicitud de renovacion o carnet digital</p>
 
-    <div class="carnet">
-        <img src="IMG/foto.jpeg" alt="Foto de Perfil" id="foto-perfil">
-        <input type="file" id="foto-input" accept="image/*" hidden>
-        <button type="button" id="cambiar-foto-btn" class="boton-cambiar-foto">
-            <i class="fas fa-camera"></i> Cambiar imagen
-        </button>
-        <p><b>Nombre:</b> <span id="carnet-nombre">Cargando...</span></p>
-        <p><b>ID:</b> <span id="carnet-id">---</span></p>
-        <p><b>Programa:</b> <span id="carnet-programa">---</span></p>
-        <p><b>Vence:</b> <span id="carnet-vencimiento">2026-2</span></p>
-
-        <div id="qrcode"></div>
-
-        <a href="index.html" class="volver" style="margin-top: 15px; font-weight: bold;">
-            <i class="fas fa-arrow-left"></i> Volver al inicio
-        </a>
-
-        <a href="cambiar-contrasena.html" class="volver" style="margin-top: 15px; font-weight: bold;">
-            <i class="fas fa-key"></i> Cambiar contraseña
-        </a>
-
-        <button onclick="logout()" style="background: #333; margin-top: 20px; padding: 10px; font-size: 12px;">
-            <i class="fas fa-sign-out-alt"></i> Cerrar Sesion
-        </button>
+            <form action="#" method="POST">
+                <input type="text" placeholder="Nombre completo" required>
+                <input type="text" placeholder="Numero de identificacion" required>
+                <input type="email" placeholder="Correo electronico institucional / personal" required>
+                
+                <select required>
+                    <option value="" disabled selected>Seleccione su programa academico</option>
+                    <option value="derecho">Derecho</option>
+                    <option value="ingenieria-tic">Ingenieria en TIC</option>
+                    <option value="ingenieria-civil">Ingenieria Civil</option>
+                    <option value="ingenieria-industrial">Ingenieria Industrial</option>
+                    <option value="comunicacion-corporativa">Comunicacion Corporativa</option>
+                    <option value="administracion">Administracion de Empresas</option>
+                    <option value="contaduria">Contaduria Publica</option>
+                </select>
+                
+                <button type="submit">Enviar solicitud</button>
+            </form>
+            
+            <a href="../index.html" style="margin-top: 20px; display: block; font-weight: bold;">
+                <i class="fas fa-arrow-left"></i> Volver al inicio
+            </a>
+        </div>
     </div>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-    <script src="js/config.js"></script>
-    <script src="js/ui.js"></script>
-    <script src="js/carnet.js"></script>
 
     <footer class="footer">
         <div class="footer-content">
@@ -63,7 +60,7 @@
 
             <div class="footer-section">
                 <h4>Enlaces Rapidos</h4>
-                <a href="index.html">Inicio</a>
+                <a href="../index.html">Inicio</a>
                 <a href="https://www.unilibre.edu.co/biblioteca" target="_blank">Biblioteca</a>
                 <a href="https://www.unilibre.edu.co/cucuta/" target="_blank">Seccional Cucuta</a>
                 <a href="https://www.kawak.com.co/unilibre/pqrs/pqrs_index.php" target="_blank">PQRS - Soporte Tecnico</a>
@@ -91,5 +88,10 @@
             </div>
         </div>
     </footer>
+
 </body>
 </html>
+
+
+
+
